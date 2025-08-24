@@ -1,0 +1,1616 @@
+2025-08-23 20:20:55,069:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-23 20:20:55,070:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-23 20:20:55,070:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-23 20:20:55,070:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-23 20:49:10,612:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-23 20:49:10,613:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-23 20:49:10,613:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-23 20:49:10,613:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-23 21:10:15,172:INFO:PyCaret ClassificationExperiment
+2025-08-23 21:10:15,212:INFO:Logging name: clf-default-name
+2025-08-23 21:10:15,213:INFO:ML Usecase: MLUsecase.CLASSIFICATION
+2025-08-23 21:10:15,244:INFO:version 3.3.2
+2025-08-23 21:10:15,244:INFO:Initializing setup()
+2025-08-23 21:10:15,244:INFO:self.USI: 0a88
+2025-08-23 21:10:15,245:INFO:self._variable_keys: {'fold_shuffle_param', 'gpu_n_jobs_param', 'fold_groups_param', 'fix_imbalance', 'idx', 'memory', 'log_plots_param', 'n_jobs_param', 'exp_name_log', 'X', '_ml_usecase', 'pipeline', 'exp_id', 'X_train', 'X_test', 'y_train', 'fold_generator', 'html_param', 'data', 'gpu_param', 'y_test', 'target_param', 'USI', 'y', 'is_multiclass', 'logging_param', 'seed', '_available_plots'}
+2025-08-23 21:10:15,261:INFO:Checking environment
+2025-08-23 21:10:15,262:INFO:python_version: 3.11.13
+2025-08-23 21:10:15,262:INFO:python_build: ('main', 'Jun  5 2025 13:03:15')
+2025-08-23 21:10:15,263:INFO:machine: AMD64
+2025-08-23 21:10:15,263:INFO:platform: Windows-10-10.0.19045-SP0
+2025-08-23 21:10:15,371:INFO:Memory: svmem(total=4205928448, available=980533248, percent=76.7, used=3225395200, free=980533248)
+2025-08-23 21:10:15,371:INFO:Physical Core: 2
+2025-08-23 21:10:15,371:INFO:Logical Core: 4
+2025-08-23 21:10:15,372:INFO:Checking libraries
+2025-08-23 21:10:15,388:INFO:System:
+2025-08-23 21:10:15,447:INFO:    python: 3.11.13 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:03:15) [MSC v.1929 64 bit (AMD64)]
+2025-08-23 21:10:15,448:INFO:executable: C:\Users\Kelvi Orloviki\anaconda3\envs\v-11\python.exe
+2025-08-23 21:10:15,448:INFO:   machine: Windows-10-10.0.19045-SP0
+2025-08-23 21:10:15,448:INFO:PyCaret required dependencies:
+2025-08-23 21:10:31,797:INFO:                 pip: 25.1
+2025-08-23 21:10:31,797:INFO:          setuptools: 78.1.1
+2025-08-23 21:10:31,797:INFO:             pycaret: 3.3.2
+2025-08-23 21:10:31,797:INFO:             IPython: 9.4.0
+2025-08-23 21:10:31,798:INFO:          ipywidgets: 8.1.7
+2025-08-23 21:10:31,798:INFO:                tqdm: 4.67.1
+2025-08-23 21:10:31,798:INFO:               numpy: 1.26.4
+2025-08-23 21:10:31,798:INFO:              pandas: 2.1.4
+2025-08-23 21:10:31,798:INFO:              jinja2: 3.1.6
+2025-08-23 21:10:31,798:INFO:               scipy: 1.11.4
+2025-08-23 21:10:31,798:INFO:              joblib: 1.3.2
+2025-08-23 21:10:31,798:INFO:             sklearn: 1.4.2
+2025-08-23 21:10:31,798:INFO:                pyod: 2.0.5
+2025-08-23 21:10:31,798:INFO:            imblearn: 0.14.0
+2025-08-23 21:10:31,798:INFO:   category_encoders: 2.7.0
+2025-08-23 21:10:31,799:INFO:            lightgbm: 4.6.0
+2025-08-23 21:10:31,799:INFO:               numba: 0.61.2
+2025-08-23 21:10:31,799:INFO:            requests: 2.32.5
+2025-08-23 21:10:31,799:INFO:          matplotlib: 3.7.5
+2025-08-23 21:10:31,799:INFO:          scikitplot: 0.3.7
+2025-08-23 21:10:31,799:INFO:         yellowbrick: 1.5
+2025-08-23 21:10:31,799:INFO:              plotly: 5.24.1
+2025-08-23 21:10:31,799:INFO:    plotly-resampler: Not installed
+2025-08-23 21:10:31,799:INFO:             kaleido: 1.0.0
+2025-08-23 21:10:31,799:INFO:           schemdraw: 0.15
+2025-08-23 21:10:31,800:INFO:         statsmodels: 0.14.5
+2025-08-23 21:10:31,800:INFO:              sktime: 0.26.0
+2025-08-23 21:10:31,800:INFO:               tbats: 1.1.3
+2025-08-23 21:10:31,800:INFO:            pmdarima: 2.0.4
+2025-08-23 21:10:31,800:INFO:              psutil: 7.0.0
+2025-08-23 21:10:31,800:INFO:          markupsafe: 3.0.2
+2025-08-23 21:10:31,800:INFO:             pickle5: Not installed
+2025-08-23 21:10:31,800:INFO:         cloudpickle: 3.1.1
+2025-08-23 21:10:31,800:INFO:         deprecation: 2.1.0
+2025-08-23 21:10:31,800:INFO:              xxhash: 3.5.0
+2025-08-23 21:10:31,800:INFO:           wurlitzer: Not installed
+2025-08-23 21:10:31,800:INFO:PyCaret optional dependencies:
+2025-08-23 21:10:31,841:INFO:                shap: Not installed
+2025-08-23 21:10:31,841:INFO:           interpret: Not installed
+2025-08-23 21:10:31,841:INFO:                umap: Not installed
+2025-08-23 21:10:31,841:INFO:     ydata_profiling: Not installed
+2025-08-23 21:10:31,841:INFO:  explainerdashboard: Not installed
+2025-08-23 21:10:31,841:INFO:             autoviz: Not installed
+2025-08-23 21:10:31,842:INFO:           fairlearn: Not installed
+2025-08-23 21:10:31,842:INFO:          deepchecks: Not installed
+2025-08-23 21:10:31,842:INFO:             xgboost: Not installed
+2025-08-23 21:10:31,842:INFO:            catboost: Not installed
+2025-08-23 21:10:31,842:INFO:              kmodes: Not installed
+2025-08-23 21:10:31,842:INFO:             mlxtend: Not installed
+2025-08-23 21:10:31,842:INFO:       statsforecast: Not installed
+2025-08-23 21:10:31,842:INFO:        tune_sklearn: Not installed
+2025-08-23 21:10:31,842:INFO:                 ray: Not installed
+2025-08-23 21:10:31,842:INFO:            hyperopt: Not installed
+2025-08-23 21:10:31,842:INFO:              optuna: Not installed
+2025-08-23 21:10:31,842:INFO:               skopt: Not installed
+2025-08-23 21:10:31,843:INFO:              mlflow: Not installed
+2025-08-23 21:10:31,843:INFO:              gradio: Not installed
+2025-08-23 21:10:31,843:INFO:             fastapi: Not installed
+2025-08-23 21:10:31,843:INFO:             uvicorn: Not installed
+2025-08-23 21:10:31,843:INFO:              m2cgen: Not installed
+2025-08-23 21:10:31,843:INFO:           evidently: Not installed
+2025-08-23 21:10:31,843:INFO:               fugue: Not installed
+2025-08-23 21:10:31,843:INFO:           streamlit: Not installed
+2025-08-23 21:10:31,843:INFO:             prophet: Not installed
+2025-08-23 21:10:31,843:INFO:None
+2025-08-23 21:10:31,861:INFO:Set up data.
+2025-08-23 21:10:33,892:INFO:Set up folding strategy.
+2025-08-23 21:10:33,893:INFO:Set up train/test split.
+2025-08-23 21:10:35,791:INFO:Set up index.
+2025-08-23 21:10:36,029:INFO:Assigning column types.
+2025-08-23 21:10:36,230:INFO:Engine successfully changes for model 'lr' to 'sklearn'.
+2025-08-23 21:10:36,501:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2025-08-23 21:10:36,734:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2025-08-23 21:10:37,181:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-23 21:10:37,216:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-23 21:10:37,326:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2025-08-23 21:10:37,328:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2025-08-23 21:10:37,398:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-23 21:10:37,399:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-23 21:10:37,400:INFO:Engine successfully changes for model 'knn' to 'sklearn'.
+2025-08-23 21:10:37,547:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2025-08-23 21:10:37,609:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-23 21:10:37,609:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-23 21:10:37,706:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2025-08-23 21:10:37,765:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-23 21:10:37,765:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-23 21:10:37,766:INFO:Engine successfully changes for model 'rbfsvm' to 'sklearn'.
+2025-08-23 21:10:37,923:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-23 21:10:37,924:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-23 21:10:38,108:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-23 21:10:38,109:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-23 21:10:38,369:INFO:Preparing preprocessing pipeline...
+2025-08-23 21:10:38,513:INFO:Set up simple imputation.
+2025-08-23 21:10:38,822:INFO:Set up encoding of ordinal features.
+2025-08-23 21:10:39,158:INFO:Set up encoding of categorical features.
+2025-08-23 21:10:39,161:INFO:Set up column transformation.
+2025-08-23 21:10:39,161:INFO:Set up feature normalization.
+2025-08-23 21:12:04,584:INFO:Finished creating preprocessing pipeline.
+2025-08-23 21:12:05,362:INFO:Pipeline: Pipeline(memory=FastMemory(location=C:\Users\KELVIO~1\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(exclude=None,
+                                    include=['qtd_filhos', 'idade',
+                                             'tempo_emprego',
+                                             'qt_pessoas_residencia', 'renda'],
+                                    transformer=SimpleImputer(add_indicator=False,
+                                                              copy=True,
+                                                              fill_value=None,
+                                                              keep_empty_features=False,
+                                                              missing_values=nan,
+                                                              strategy='mea...
+                                                              handle_unknown='value',
+                                                              return_df=True,
+                                                              use_cat_names=True,
+                                                              verbose=0))),
+                ('transformation',
+                 TransformerWrapper(exclude=None, include=None,
+                                    transformer=PowerTransformer(copy=True,
+                                                                 method='yeo-johnson',
+                                                                 standardize=False))),
+                ('normalize',
+                 TransformerWrapper(exclude=None, include=None,
+                                    transformer=StandardScaler(copy=True,
+                                                               with_mean=True,
+                                                               with_std=True)))],
+         verbose=False)
+2025-08-23 21:12:05,436:INFO:Creating final display dataframe.
+2025-08-23 21:13:12,414:INFO:Setup _display_container:                     Description             Value
+0                    Session id               123
+1                        Target               mau
+2                   Target type            Binary
+3           Original data shape      (750000, 14)
+4        Transformed data shape      (750000, 31)
+5   Transformed train set shape      (600000, 31)
+6    Transformed test set shape      (150000, 31)
+7              Numeric features                 5
+8          Categorical features                 7
+9                    Preprocess              True
+10              Imputation type            simple
+11           Numeric imputation              mean
+12       Categorical imputation              mode
+13     Maximum one-hot encoding                25
+14              Encoding method              None
+15               Transformation              True
+16        Transformation method       yeo-johnson
+17                    Normalize              True
+18             Normalize method            zscore
+19               Fold Generator   StratifiedKFold
+20                  Fold Number                 5
+21                     CPU Jobs                -1
+22                      Use GPU             False
+23               Log Experiment             False
+24              Experiment Name  clf-default-name
+25                          USI              0a88
+2025-08-23 21:13:39,720:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-23 21:13:39,721:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-23 21:13:39,899:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-23 21:13:39,900:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-23 21:13:41,494:INFO:setup() successfully completed in 207.05s...............
+2025-08-23 21:13:42,545:INFO:Initializing compare_models()
+2025-08-23 21:13:42,545:INFO:compare_models(self=<pycaret.classification.oop.ClassificationExperiment object at 0x00000206512F02D0>, include=None, exclude=None, fold=4, round=4, cross_validation=True, sort=Accuracy, n_select=1, budget_time=None, turbo=True, errors=ignore, fit_kwargs=None, groups=None, experiment_custom_tags=None, probability_threshold=None, verbose=True, parallel=None, caller_params={'self': <pycaret.classification.oop.ClassificationExperiment object at 0x00000206512F02D0>, 'include': None, 'exclude': None, 'fold': 4, 'round': 4, 'cross_validation': True, 'sort': 'Accuracy', 'n_select': 1, 'budget_time': None, 'turbo': True, 'errors': 'ignore', 'fit_kwargs': None, 'groups': None, 'experiment_custom_tags': None, 'probability_threshold': None, 'engine': None, 'verbose': True, 'parallel': None, '__class__': <class 'pycaret.classification.oop.ClassificationExperiment'>})
+2025-08-23 21:13:42,546:INFO:Checking exceptions
+2025-08-23 21:13:44,123:INFO:Preparing display monitor
+2025-08-23 21:14:34,132:INFO:Initializing Logistic Regression
+2025-08-23 21:14:34,133:INFO:Total runtime is 0.0009781877199808756 minutes
+2025-08-23 21:14:34,392:INFO:SubProcess create_model() called ==================================
+2025-08-23 21:14:37,625:INFO:Initializing create_model()
+2025-08-23 21:14:37,625:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x00000206512F02D0>, estimator=lr, fold=StratifiedKFold(n_splits=4, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000002065952AA90>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-23 21:14:37,626:INFO:Checking exceptions
+2025-08-23 21:14:37,626:INFO:Importing libraries
+2025-08-23 21:14:37,626:INFO:Copying training dataset
+2025-08-23 21:14:38,328:INFO:Defining folds
+2025-08-23 21:14:38,329:INFO:Declaring metric variables
+2025-08-23 21:14:38,336:INFO:Importing untrained model
+2025-08-23 21:14:38,360:INFO:Logistic Regression Imported successfully
+2025-08-23 21:14:38,482:INFO:Starting cross validation
+2025-08-23 21:14:38,597:INFO:Cross validating with StratifiedKFold(n_splits=4, random_state=None, shuffle=False), n_jobs=-1
+2025-08-23 21:21:51,493:INFO:Calculating mean and std
+2025-08-23 21:21:56,727:INFO:Creating metrics dataframe
+2025-08-23 21:21:58,417:INFO:Uploading results into container
+2025-08-23 21:21:58,421:INFO:Uploading model into container now
+2025-08-23 21:21:58,609:INFO:_master_model_container: 1
+2025-08-23 21:21:58,630:INFO:_display_container: 2
+2025-08-23 21:21:58,694:INFO:LogisticRegression(C=1.0, class_weight=None, dual=False, fit_intercept=True,
+                   intercept_scaling=1, l1_ratio=None, max_iter=1000,
+                   multi_class='auto', n_jobs=None, penalty='l2',
+                   random_state=123, solver='lbfgs', tol=0.0001, verbose=0,
+                   warm_start=False)
+2025-08-23 21:21:58,741:INFO:create_model() successfully completed......................................
+2025-08-23 21:22:44,592:INFO:SubProcess create_model() end ==================================
+2025-08-23 21:22:44,592:INFO:Creating metrics dataframe
+2025-08-23 21:22:45,003:INFO:Initializing K Neighbors Classifier
+2025-08-23 21:22:45,004:INFO:Total runtime is 8.182159213225047 minutes
+2025-08-23 21:22:45,013:INFO:SubProcess create_model() called ==================================
+2025-08-23 21:22:45,014:INFO:Initializing create_model()
+2025-08-23 21:22:45,015:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x00000206512F02D0>, estimator=knn, fold=StratifiedKFold(n_splits=4, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000002065952AA90>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-23 21:22:45,015:INFO:Checking exceptions
+2025-08-23 21:22:45,015:INFO:Importing libraries
+2025-08-23 21:22:45,065:INFO:Copying training dataset
+2025-08-23 21:22:46,868:INFO:Defining folds
+2025-08-23 21:22:46,869:INFO:Declaring metric variables
+2025-08-23 21:22:46,879:INFO:Importing untrained model
+2025-08-23 21:22:46,916:INFO:K Neighbors Classifier Imported successfully
+2025-08-23 21:22:46,955:INFO:Starting cross validation
+2025-08-23 21:22:46,965:INFO:Cross validating with StratifiedKFold(n_splits=4, random_state=None, shuffle=False), n_jobs=-1
+2025-08-23 22:16:59,670:INFO:Calculating mean and std
+2025-08-23 22:17:08,224:INFO:Creating metrics dataframe
+2025-08-23 22:17:36,924:INFO:Uploading results into container
+2025-08-23 22:17:38,645:INFO:Uploading model into container now
+2025-08-23 22:17:40,817:INFO:_master_model_container: 2
+2025-08-23 22:17:40,818:INFO:_display_container: 2
+2025-08-23 22:17:42,187:INFO:KNeighborsClassifier(algorithm='auto', leaf_size=30, metric='minkowski',
+                     metric_params=None, n_jobs=-1, n_neighbors=5, p=2,
+                     weights='uniform')
+2025-08-23 22:17:42,187:INFO:create_model() successfully completed......................................
+2025-08-24 06:57:51,046:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-24 06:57:51,059:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-24 06:57:51,060:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-24 06:57:51,060:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-24 07:06:36,154:INFO:PyCaret ClassificationExperiment
+2025-08-24 07:06:36,413:INFO:Logging name: clf-default-name
+2025-08-24 07:06:36,413:INFO:ML Usecase: MLUsecase.CLASSIFICATION
+2025-08-24 07:06:36,413:INFO:version 3.3.2
+2025-08-24 07:06:36,414:INFO:Initializing setup()
+2025-08-24 07:06:36,414:INFO:self.USI: 9576
+2025-08-24 07:06:36,414:INFO:self._variable_keys: {'html_param', 'y_train', 'fix_imbalance', 'logging_param', 'y', 'n_jobs_param', 'data', 'log_plots_param', 'X', 'fold_shuffle_param', 'y_test', 'idx', 'gpu_n_jobs_param', 'seed', 'is_multiclass', 'pipeline', 'target_param', 'exp_name_log', 'fold_generator', 'X_train', 'X_test', 'USI', 'exp_id', 'memory', 'gpu_param', '_available_plots', '_ml_usecase', 'fold_groups_param'}
+2025-08-24 07:06:36,415:INFO:Checking environment
+2025-08-24 07:06:36,415:INFO:python_version: 3.11.13
+2025-08-24 07:06:36,415:INFO:python_build: ('main', 'Jun  5 2025 13:03:15')
+2025-08-24 07:06:36,415:INFO:machine: AMD64
+2025-08-24 07:06:36,416:INFO:platform: Windows-10-10.0.19045-SP0
+2025-08-24 07:06:36,465:INFO:Memory: svmem(total=4205928448, available=703348736, percent=83.3, used=3502579712, free=703348736)
+2025-08-24 07:06:36,466:INFO:Physical Core: 2
+2025-08-24 07:06:36,466:INFO:Logical Core: 4
+2025-08-24 07:06:36,466:INFO:Checking libraries
+2025-08-24 07:06:36,467:INFO:System:
+2025-08-24 07:06:36,467:INFO:    python: 3.11.13 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:03:15) [MSC v.1929 64 bit (AMD64)]
+2025-08-24 07:06:36,467:INFO:executable: C:\Users\Kelvi Orloviki\anaconda3\envs\v-11\python.exe
+2025-08-24 07:06:36,468:INFO:   machine: Windows-10-10.0.19045-SP0
+2025-08-24 07:06:36,468:INFO:PyCaret required dependencies:
+2025-08-24 07:06:41,836:INFO:                 pip: 25.1
+2025-08-24 07:06:41,836:INFO:          setuptools: 78.1.1
+2025-08-24 07:06:41,836:INFO:             pycaret: 3.3.2
+2025-08-24 07:06:41,837:INFO:             IPython: 9.4.0
+2025-08-24 07:06:41,837:INFO:          ipywidgets: 8.1.7
+2025-08-24 07:06:41,837:INFO:                tqdm: 4.67.1
+2025-08-24 07:06:41,837:INFO:               numpy: 1.26.4
+2025-08-24 07:06:41,837:INFO:              pandas: 2.1.4
+2025-08-24 07:06:41,837:INFO:              jinja2: 3.1.6
+2025-08-24 07:06:41,838:INFO:               scipy: 1.11.4
+2025-08-24 07:06:41,838:INFO:              joblib: 1.3.2
+2025-08-24 07:06:41,838:INFO:             sklearn: 1.4.2
+2025-08-24 07:06:41,838:INFO:                pyod: 2.0.5
+2025-08-24 07:06:41,838:INFO:            imblearn: 0.14.0
+2025-08-24 07:06:41,838:INFO:   category_encoders: 2.7.0
+2025-08-24 07:06:41,839:INFO:            lightgbm: 4.6.0
+2025-08-24 07:06:41,839:INFO:               numba: 0.61.2
+2025-08-24 07:06:41,839:INFO:            requests: 2.32.5
+2025-08-24 07:06:41,839:INFO:          matplotlib: 3.7.5
+2025-08-24 07:06:41,839:INFO:          scikitplot: 0.3.7
+2025-08-24 07:06:41,839:INFO:         yellowbrick: 1.5
+2025-08-24 07:06:41,840:INFO:              plotly: 5.24.1
+2025-08-24 07:06:41,840:INFO:    plotly-resampler: Not installed
+2025-08-24 07:06:41,840:INFO:             kaleido: 1.0.0
+2025-08-24 07:06:41,840:INFO:           schemdraw: 0.15
+2025-08-24 07:06:41,840:INFO:         statsmodels: 0.14.5
+2025-08-24 07:06:41,840:INFO:              sktime: 0.26.0
+2025-08-24 07:06:41,840:INFO:               tbats: 1.1.3
+2025-08-24 07:06:41,841:INFO:            pmdarima: 2.0.4
+2025-08-24 07:06:41,841:INFO:              psutil: 7.0.0
+2025-08-24 07:06:41,841:INFO:          markupsafe: 3.0.2
+2025-08-24 07:06:41,841:INFO:             pickle5: Not installed
+2025-08-24 07:06:41,841:INFO:         cloudpickle: 3.1.1
+2025-08-24 07:06:41,841:INFO:         deprecation: 2.1.0
+2025-08-24 07:06:41,841:INFO:              xxhash: 3.5.0
+2025-08-24 07:06:41,842:INFO:           wurlitzer: Not installed
+2025-08-24 07:06:41,842:INFO:PyCaret optional dependencies:
+2025-08-24 07:06:41,893:INFO:                shap: Not installed
+2025-08-24 07:06:41,893:INFO:           interpret: Not installed
+2025-08-24 07:06:41,893:INFO:                umap: Not installed
+2025-08-24 07:06:41,893:INFO:     ydata_profiling: Not installed
+2025-08-24 07:06:41,893:INFO:  explainerdashboard: Not installed
+2025-08-24 07:06:41,894:INFO:             autoviz: Not installed
+2025-08-24 07:06:41,894:INFO:           fairlearn: Not installed
+2025-08-24 07:06:41,894:INFO:          deepchecks: Not installed
+2025-08-24 07:06:41,894:INFO:             xgboost: Not installed
+2025-08-24 07:06:41,894:INFO:            catboost: Not installed
+2025-08-24 07:06:41,894:INFO:              kmodes: Not installed
+2025-08-24 07:06:41,894:INFO:             mlxtend: Not installed
+2025-08-24 07:06:41,895:INFO:       statsforecast: Not installed
+2025-08-24 07:06:41,895:INFO:        tune_sklearn: Not installed
+2025-08-24 07:06:41,895:INFO:                 ray: Not installed
+2025-08-24 07:06:41,895:INFO:            hyperopt: Not installed
+2025-08-24 07:06:41,895:INFO:              optuna: Not installed
+2025-08-24 07:06:41,895:INFO:               skopt: Not installed
+2025-08-24 07:06:41,895:INFO:              mlflow: Not installed
+2025-08-24 07:06:41,896:INFO:              gradio: Not installed
+2025-08-24 07:06:41,896:INFO:             fastapi: Not installed
+2025-08-24 07:06:41,896:INFO:             uvicorn: Not installed
+2025-08-24 07:06:41,896:INFO:              m2cgen: Not installed
+2025-08-24 07:06:41,896:INFO:           evidently: Not installed
+2025-08-24 07:06:41,896:INFO:               fugue: Not installed
+2025-08-24 07:06:41,897:INFO:           streamlit: Not installed
+2025-08-24 07:06:41,897:INFO:             prophet: Not installed
+2025-08-24 07:06:41,897:INFO:None
+2025-08-24 07:06:41,897:INFO:Set up data.
+2025-08-24 07:06:44,064:INFO:Set up folding strategy.
+2025-08-24 07:06:44,064:INFO:Set up train/test split.
+2025-08-24 07:06:46,463:INFO:Set up index.
+2025-08-24 07:06:46,602:INFO:Assigning column types.
+2025-08-24 07:06:46,770:INFO:Engine successfully changes for model 'lr' to 'sklearn'.
+2025-08-24 07:06:46,915:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2025-08-24 07:06:47,175:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2025-08-24 07:06:47,935:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-24 07:06:47,936:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-24 07:06:48,044:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2025-08-24 07:06:48,046:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2025-08-24 07:06:48,105:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-24 07:06:48,105:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-24 07:06:48,106:INFO:Engine successfully changes for model 'knn' to 'sklearn'.
+2025-08-24 07:06:48,222:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2025-08-24 07:06:48,309:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-24 07:06:48,309:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-24 07:06:48,404:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2025-08-24 07:06:48,465:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-24 07:06:48,466:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-24 07:06:48,467:INFO:Engine successfully changes for model 'rbfsvm' to 'sklearn'.
+2025-08-24 07:06:48,616:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-24 07:06:48,617:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-24 07:06:48,769:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-24 07:06:48,770:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-24 07:06:48,926:INFO:Preparing preprocessing pipeline...
+2025-08-24 07:06:49,093:INFO:Set up simple imputation.
+2025-08-24 07:06:49,437:INFO:Set up encoding of ordinal features.
+2025-08-24 07:06:49,635:INFO:Set up encoding of categorical features.
+2025-08-24 07:06:49,637:INFO:Set up column transformation.
+2025-08-24 07:06:49,637:INFO:Set up feature normalization.
+2025-08-24 07:09:02,773:INFO:Finished creating preprocessing pipeline.
+2025-08-24 07:09:03,306:INFO:Pipeline: Pipeline(memory=FastMemory(location=C:\Users\KELVIO~1\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(exclude=None,
+                                    include=['qtd_filhos', 'idade',
+                                             'tempo_emprego',
+                                             'qt_pessoas_residencia', 'renda'],
+                                    transformer=SimpleImputer(add_indicator=False,
+                                                              copy=True,
+                                                              fill_value=None,
+                                                              keep_empty_features=False,
+                                                              missing_values=nan,
+                                                              strategy='mea...
+                                                              handle_unknown='value',
+                                                              return_df=True,
+                                                              use_cat_names=True,
+                                                              verbose=0))),
+                ('transformation',
+                 TransformerWrapper(exclude=None, include=None,
+                                    transformer=PowerTransformer(copy=True,
+                                                                 method='yeo-johnson',
+                                                                 standardize=False))),
+                ('normalize',
+                 TransformerWrapper(exclude=None, include=None,
+                                    transformer=StandardScaler(copy=True,
+                                                               with_mean=True,
+                                                               with_std=True)))],
+         verbose=False)
+2025-08-24 07:09:03,306:INFO:Creating final display dataframe.
+2025-08-24 07:09:56,926:INFO:Setup _display_container:                     Description             Value
+0                    Session id               123
+1                        Target               mau
+2                   Target type            Binary
+3           Original data shape      (750000, 14)
+4        Transformed data shape      (750000, 31)
+5   Transformed train set shape      (600000, 31)
+6    Transformed test set shape      (150000, 31)
+7              Numeric features                 5
+8          Categorical features                 7
+9                    Preprocess              True
+10              Imputation type            simple
+11           Numeric imputation              mean
+12       Categorical imputation              mode
+13     Maximum one-hot encoding                25
+14              Encoding method              None
+15               Transformation              True
+16        Transformation method       yeo-johnson
+17                    Normalize              True
+18             Normalize method            zscore
+19               Fold Generator   StratifiedKFold
+20                  Fold Number                 5
+21                     CPU Jobs                -1
+22                      Use GPU             False
+23               Log Experiment             False
+24              Experiment Name  clf-default-name
+25                          USI              9576
+2025-08-24 07:10:02,684:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-24 07:10:02,685:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-24 07:10:02,829:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-24 07:10:02,830:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-24 07:10:02,974:INFO:setup() successfully completed in 210.25s...............
+2025-08-24 07:10:05,894:INFO:Initializing compare_models()
+2025-08-24 07:10:05,894:INFO:compare_models(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001D6EBD8B010>, include=None, exclude=None, fold=4, round=4, cross_validation=True, sort=Accuracy, n_select=1, budget_time=None, turbo=True, errors=ignore, fit_kwargs=None, groups=None, experiment_custom_tags=None, probability_threshold=None, verbose=True, parallel=None, caller_params={'self': <pycaret.classification.oop.ClassificationExperiment object at 0x000001D6EBD8B010>, 'include': None, 'exclude': None, 'fold': 4, 'round': 4, 'cross_validation': True, 'sort': 'Accuracy', 'n_select': 1, 'budget_time': None, 'turbo': True, 'errors': 'ignore', 'fit_kwargs': None, 'groups': None, 'experiment_custom_tags': None, 'probability_threshold': None, 'engine': None, 'verbose': True, 'parallel': None, '__class__': <class 'pycaret.classification.oop.ClassificationExperiment'>})
+2025-08-24 07:10:05,894:INFO:Checking exceptions
+2025-08-24 07:10:10,097:INFO:Preparing display monitor
+2025-08-24 07:10:32,525:INFO:Initializing Logistic Regression
+2025-08-24 07:10:32,556:INFO:Total runtime is 3.2738844553629556e-05 minutes
+2025-08-24 07:10:32,572:INFO:SubProcess create_model() called ==================================
+2025-08-24 07:10:32,893:INFO:Initializing create_model()
+2025-08-24 07:10:32,893:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001D6EBD8B010>, estimator=lr, fold=StratifiedKFold(n_splits=4, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001D73A8AEE10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-24 07:10:32,893:INFO:Checking exceptions
+2025-08-24 07:10:32,893:INFO:Importing libraries
+2025-08-24 07:10:32,893:INFO:Copying training dataset
+2025-08-24 07:10:33,419:INFO:Defining folds
+2025-08-24 07:10:33,420:INFO:Declaring metric variables
+2025-08-24 07:10:33,427:INFO:Importing untrained model
+2025-08-24 07:10:33,435:INFO:Logistic Regression Imported successfully
+2025-08-24 07:10:33,479:INFO:Starting cross validation
+2025-08-24 07:10:33,503:INFO:Cross validating with StratifiedKFold(n_splits=4, random_state=None, shuffle=False), n_jobs=-1
+2025-08-24 07:17:21,367:INFO:Calculating mean and std
+2025-08-24 07:17:33,262:INFO:Creating metrics dataframe
+2025-08-24 07:17:38,051:INFO:Uploading results into container
+2025-08-24 07:17:38,057:INFO:Uploading model into container now
+2025-08-24 07:17:40,183:INFO:_master_model_container: 1
+2025-08-24 07:17:40,183:INFO:_display_container: 2
+2025-08-24 07:17:40,536:INFO:LogisticRegression(C=1.0, class_weight=None, dual=False, fit_intercept=True,
+                   intercept_scaling=1, l1_ratio=None, max_iter=1000,
+                   multi_class='auto', n_jobs=None, penalty='l2',
+                   random_state=123, solver='lbfgs', tol=0.0001, verbose=0,
+                   warm_start=False)
+2025-08-24 07:17:40,988:INFO:create_model() successfully completed......................................
+2025-08-24 07:18:21,816:INFO:SubProcess create_model() end ==================================
+2025-08-24 07:18:21,817:INFO:Creating metrics dataframe
+2025-08-24 07:18:22,235:INFO:Initializing K Neighbors Classifier
+2025-08-24 07:18:22,235:INFO:Total runtime is 7.828515847524007 minutes
+2025-08-24 07:18:22,273:INFO:SubProcess create_model() called ==================================
+2025-08-24 07:18:22,276:INFO:Initializing create_model()
+2025-08-24 07:18:22,276:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001D6EBD8B010>, estimator=knn, fold=StratifiedKFold(n_splits=4, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001D73A8AEE10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-24 07:18:22,331:INFO:Checking exceptions
+2025-08-24 07:18:22,332:INFO:Importing libraries
+2025-08-24 07:18:22,376:INFO:Copying training dataset
+2025-08-24 07:18:23,500:INFO:Defining folds
+2025-08-24 07:18:23,500:INFO:Declaring metric variables
+2025-08-24 07:18:23,513:INFO:Importing untrained model
+2025-08-24 07:18:23,523:INFO:K Neighbors Classifier Imported successfully
+2025-08-24 07:18:23,546:INFO:Starting cross validation
+2025-08-24 07:18:23,557:INFO:Cross validating with StratifiedKFold(n_splits=4, random_state=None, shuffle=False), n_jobs=-1
+2025-08-24 08:08:45,081:INFO:Calculating mean and std
+2025-08-24 08:08:47,128:INFO:Creating metrics dataframe
+2025-08-24 08:08:49,845:INFO:Uploading results into container
+2025-08-24 08:08:49,905:INFO:Uploading model into container now
+2025-08-24 08:08:50,244:INFO:_master_model_container: 2
+2025-08-24 08:08:50,245:INFO:_display_container: 2
+2025-08-24 08:08:51,037:INFO:KNeighborsClassifier(algorithm='auto', leaf_size=30, metric='minkowski',
+                     metric_params=None, n_jobs=-1, n_neighbors=5, p=2,
+                     weights='uniform')
+2025-08-24 08:08:51,038:INFO:create_model() successfully completed......................................
+2025-08-24 08:09:18,031:INFO:SubProcess create_model() end ==================================
+2025-08-24 08:09:18,031:INFO:Creating metrics dataframe
+2025-08-24 08:09:18,653:INFO:Initializing Naive Bayes
+2025-08-24 08:09:18,693:INFO:Total runtime is 58.768828229109445 minutes
+2025-08-24 08:09:18,808:INFO:SubProcess create_model() called ==================================
+2025-08-24 08:09:18,810:INFO:Initializing create_model()
+2025-08-24 08:09:18,811:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001D6EBD8B010>, estimator=nb, fold=StratifiedKFold(n_splits=4, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001D73A8AEE10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-24 08:09:18,812:INFO:Checking exceptions
+2025-08-24 08:09:18,812:INFO:Importing libraries
+2025-08-24 08:09:18,887:INFO:Copying training dataset
+2025-08-24 08:09:19,531:INFO:Defining folds
+2025-08-24 08:09:19,532:INFO:Declaring metric variables
+2025-08-24 08:09:19,539:INFO:Importing untrained model
+2025-08-24 08:09:19,546:INFO:Naive Bayes Imported successfully
+2025-08-24 08:09:19,559:INFO:Starting cross validation
+2025-08-24 08:09:19,572:INFO:Cross validating with StratifiedKFold(n_splits=4, random_state=None, shuffle=False), n_jobs=-1
+2025-08-24 08:11:43,993:INFO:Calculating mean and std
+2025-08-24 08:11:44,732:INFO:Creating metrics dataframe
+2025-08-24 08:11:45,273:INFO:Uploading results into container
+2025-08-24 08:11:45,389:INFO:Uploading model into container now
+2025-08-24 08:11:45,774:INFO:_master_model_container: 3
+2025-08-24 08:11:45,774:INFO:_display_container: 2
+2025-08-24 08:11:46,088:INFO:GaussianNB(priors=None, var_smoothing=1e-09)
+2025-08-24 08:11:46,089:INFO:create_model() successfully completed......................................
+2025-08-24 08:11:52,935:INFO:SubProcess create_model() end ==================================
+2025-08-24 08:11:52,935:INFO:Creating metrics dataframe
+2025-08-24 08:11:53,724:INFO:Initializing Decision Tree Classifier
+2025-08-24 08:11:53,725:INFO:Total runtime is 61.35334772268931 minutes
+2025-08-24 08:11:53,779:INFO:SubProcess create_model() called ==================================
+2025-08-24 08:11:53,780:INFO:Initializing create_model()
+2025-08-24 08:11:53,781:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001D6EBD8B010>, estimator=dt, fold=StratifiedKFold(n_splits=4, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001D73A8AEE10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-24 08:11:53,781:INFO:Checking exceptions
+2025-08-24 08:11:53,781:INFO:Importing libraries
+2025-08-24 08:11:53,871:INFO:Copying training dataset
+2025-08-24 08:11:57,714:INFO:Defining folds
+2025-08-24 08:11:57,714:INFO:Declaring metric variables
+2025-08-24 08:11:57,725:INFO:Importing untrained model
+2025-08-24 08:11:57,737:INFO:Decision Tree Classifier Imported successfully
+2025-08-24 08:11:57,800:INFO:Starting cross validation
+2025-08-24 08:11:57,807:INFO:Cross validating with StratifiedKFold(n_splits=4, random_state=None, shuffle=False), n_jobs=-1
+2025-08-24 08:13:58,965:INFO:Calculating mean and std
+2025-08-24 08:13:59,136:INFO:Creating metrics dataframe
+2025-08-24 08:13:59,263:INFO:Uploading results into container
+2025-08-24 08:13:59,302:INFO:Uploading model into container now
+2025-08-24 08:13:59,349:INFO:_master_model_container: 4
+2025-08-24 08:13:59,350:INFO:_display_container: 2
+2025-08-24 08:13:59,488:INFO:DecisionTreeClassifier(ccp_alpha=0.0, class_weight=None, criterion='gini',
+                       max_depth=None, max_features=None, max_leaf_nodes=None,
+                       min_impurity_decrease=0.0, min_samples_leaf=1,
+                       min_samples_split=2, min_weight_fraction_leaf=0.0,
+                       monotonic_cst=None, random_state=123, splitter='best')
+2025-08-24 08:13:59,489:INFO:create_model() successfully completed......................................
+2025-08-24 08:14:00,882:INFO:SubProcess create_model() end ==================================
+2025-08-24 08:14:00,882:INFO:Creating metrics dataframe
+2025-08-24 08:14:01,106:INFO:Initializing SVM - Linear Kernel
+2025-08-24 08:14:01,107:INFO:Total runtime is 63.47636992136637 minutes
+2025-08-24 08:14:01,123:INFO:SubProcess create_model() called ==================================
+2025-08-24 08:14:01,124:INFO:Initializing create_model()
+2025-08-24 08:14:01,125:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001D6EBD8B010>, estimator=svm, fold=StratifiedKFold(n_splits=4, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001D73A8AEE10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-24 08:14:01,126:INFO:Checking exceptions
+2025-08-24 08:14:01,126:INFO:Importing libraries
+2025-08-24 08:14:01,126:INFO:Copying training dataset
+2025-08-24 08:14:04,754:INFO:Defining folds
+2025-08-24 08:14:04,755:INFO:Declaring metric variables
+2025-08-24 08:14:04,823:INFO:Importing untrained model
+2025-08-24 08:14:04,842:INFO:SVM - Linear Kernel Imported successfully
+2025-08-24 08:14:04,889:INFO:Starting cross validation
+2025-08-24 08:14:04,950:INFO:Cross validating with StratifiedKFold(n_splits=4, random_state=None, shuffle=False), n_jobs=-1
+2025-08-24 08:15:58,217:INFO:Calculating mean and std
+2025-08-24 08:15:58,226:INFO:Creating metrics dataframe
+2025-08-24 08:15:58,238:INFO:Uploading results into container
+2025-08-24 08:15:58,241:INFO:Uploading model into container now
+2025-08-24 08:15:58,244:INFO:_master_model_container: 5
+2025-08-24 08:15:58,245:INFO:_display_container: 2
+2025-08-24 08:15:58,248:INFO:SGDClassifier(alpha=0.0001, average=False, class_weight=None,
+              early_stopping=False, epsilon=0.1, eta0=0.001, fit_intercept=True,
+              l1_ratio=0.15, learning_rate='optimal', loss='hinge',
+              max_iter=1000, n_iter_no_change=5, n_jobs=-1, penalty='l2',
+              power_t=0.5, random_state=123, shuffle=True, tol=0.001,
+              validation_fraction=0.1, verbose=0, warm_start=False)
+2025-08-24 08:15:58,248:INFO:create_model() successfully completed......................................
+2025-08-24 08:16:01,349:INFO:SubProcess create_model() end ==================================
+2025-08-24 08:16:01,350:INFO:Creating metrics dataframe
+2025-08-24 08:16:01,636:INFO:Initializing Ridge Classifier
+2025-08-24 08:16:01,637:INFO:Total runtime is 65.48521068493525 minutes
+2025-08-24 08:16:01,647:INFO:SubProcess create_model() called ==================================
+2025-08-24 08:16:01,648:INFO:Initializing create_model()
+2025-08-24 08:16:01,648:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001D6EBD8B010>, estimator=ridge, fold=StratifiedKFold(n_splits=4, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001D73A8AEE10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-24 08:16:01,649:INFO:Checking exceptions
+2025-08-24 08:16:01,650:INFO:Importing libraries
+2025-08-24 08:16:01,650:INFO:Copying training dataset
+2025-08-24 08:16:02,337:INFO:Defining folds
+2025-08-24 08:16:02,338:INFO:Declaring metric variables
+2025-08-24 08:16:02,374:INFO:Importing untrained model
+2025-08-24 08:16:02,422:INFO:Ridge Classifier Imported successfully
+2025-08-24 08:16:02,449:INFO:Starting cross validation
+2025-08-24 08:16:02,459:INFO:Cross validating with StratifiedKFold(n_splits=4, random_state=None, shuffle=False), n_jobs=-1
+2025-08-24 08:18:05,255:INFO:Calculating mean and std
+2025-08-24 08:18:05,276:INFO:Creating metrics dataframe
+2025-08-24 08:18:05,303:INFO:Uploading results into container
+2025-08-24 08:18:05,308:INFO:Uploading model into container now
+2025-08-24 08:18:05,311:INFO:_master_model_container: 6
+2025-08-24 08:18:05,311:INFO:_display_container: 2
+2025-08-24 08:18:05,313:INFO:RidgeClassifier(alpha=1.0, class_weight=None, copy_X=True, fit_intercept=True,
+                max_iter=None, positive=False, random_state=123, solver='auto',
+                tol=0.0001)
+2025-08-24 08:18:05,313:INFO:create_model() successfully completed......................................
+2025-08-24 08:18:05,604:INFO:SubProcess create_model() end ==================================
+2025-08-24 08:18:05,604:INFO:Creating metrics dataframe
+2025-08-24 08:18:05,884:INFO:Initializing Random Forest Classifier
+2025-08-24 08:18:05,884:INFO:Total runtime is 67.55599468946457 minutes
+2025-08-24 08:18:05,909:INFO:SubProcess create_model() called ==================================
+2025-08-24 08:18:05,910:INFO:Initializing create_model()
+2025-08-24 08:18:05,910:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001D6EBD8B010>, estimator=rf, fold=StratifiedKFold(n_splits=4, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001D73A8AEE10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-24 08:18:05,910:INFO:Checking exceptions
+2025-08-24 08:18:05,910:INFO:Importing libraries
+2025-08-24 08:18:05,910:INFO:Copying training dataset
+2025-08-24 08:18:06,482:INFO:Defining folds
+2025-08-24 08:18:06,483:INFO:Declaring metric variables
+2025-08-24 08:18:06,507:INFO:Importing untrained model
+2025-08-24 08:18:06,520:INFO:Random Forest Classifier Imported successfully
+2025-08-24 08:18:06,535:INFO:Starting cross validation
+2025-08-24 08:18:06,606:INFO:Cross validating with StratifiedKFold(n_splits=4, random_state=None, shuffle=False), n_jobs=-1
+2025-08-24 08:21:47,376:INFO:Calculating mean and std
+2025-08-24 08:21:47,383:INFO:Creating metrics dataframe
+2025-08-24 08:21:47,536:INFO:Uploading results into container
+2025-08-24 08:21:47,538:INFO:Uploading model into container now
+2025-08-24 08:21:47,540:INFO:_master_model_container: 7
+2025-08-24 08:21:47,540:INFO:_display_container: 2
+2025-08-24 08:21:47,543:INFO:RandomForestClassifier(bootstrap=True, ccp_alpha=0.0, class_weight=None,
+                       criterion='gini', max_depth=None, max_features='sqrt',
+                       max_leaf_nodes=None, max_samples=None,
+                       min_impurity_decrease=0.0, min_samples_leaf=1,
+                       min_samples_split=2, min_weight_fraction_leaf=0.0,
+                       monotonic_cst=None, n_estimators=100, n_jobs=-1,
+                       oob_score=False, random_state=123, verbose=0,
+                       warm_start=False)
+2025-08-24 08:21:47,543:INFO:create_model() successfully completed......................................
+2025-08-24 08:21:47,835:INFO:SubProcess create_model() end ==================================
+2025-08-24 08:21:47,836:INFO:Creating metrics dataframe
+2025-08-24 08:21:48,763:INFO:Initializing Quadratic Discriminant Analysis
+2025-08-24 08:21:48,764:INFO:Total runtime is 71.27065745592117 minutes
+2025-08-24 08:21:49,100:INFO:SubProcess create_model() called ==================================
+2025-08-24 08:21:49,101:INFO:Initializing create_model()
+2025-08-24 08:21:49,102:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001D6EBD8B010>, estimator=qda, fold=StratifiedKFold(n_splits=4, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001D73A8AEE10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-24 08:21:49,102:INFO:Checking exceptions
+2025-08-24 08:21:49,103:INFO:Importing libraries
+2025-08-24 08:21:49,103:INFO:Copying training dataset
+2025-08-24 08:21:50,135:INFO:Defining folds
+2025-08-24 08:21:50,136:INFO:Declaring metric variables
+2025-08-24 08:21:50,428:INFO:Importing untrained model
+2025-08-24 08:21:50,439:INFO:Quadratic Discriminant Analysis Imported successfully
+2025-08-24 08:21:50,522:INFO:Starting cross validation
+2025-08-24 08:21:50,597:INFO:Cross validating with StratifiedKFold(n_splits=4, random_state=None, shuffle=False), n_jobs=-1
+2025-08-24 08:24:13,297:WARNING:C:\Users\Kelvi Orloviki\anaconda3\envs\v-11\Lib\site-packages\sklearn\discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2025-08-24 08:24:11,336:WARNING:C:\Users\Kelvi Orloviki\anaconda3\envs\v-11\Lib\site-packages\sklearn\discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2025-08-24 08:24:20,757:WARNING:C:\Users\Kelvi Orloviki\anaconda3\envs\v-11\Lib\site-packages\sklearn\discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2025-08-24 08:24:27,367:WARNING:C:\Users\Kelvi Orloviki\anaconda3\envs\v-11\Lib\site-packages\sklearn\discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2025-08-24 08:25:57,902:INFO:Calculating mean and std
+2025-08-24 08:26:04,161:INFO:Creating metrics dataframe
+2025-08-24 08:26:11,530:INFO:Uploading results into container
+2025-08-24 08:26:11,864:INFO:Uploading model into container now
+2025-08-24 08:26:12,433:INFO:_master_model_container: 8
+2025-08-24 08:26:12,433:INFO:_display_container: 2
+2025-08-24 08:26:12,801:INFO:QuadraticDiscriminantAnalysis(priors=None, reg_param=0.0,
+                              store_covariance=False, tol=0.0001)
+2025-08-24 08:26:12,801:INFO:create_model() successfully completed......................................
+2025-08-24 08:26:46,847:INFO:SubProcess create_model() end ==================================
+2025-08-24 08:26:46,847:INFO:Creating metrics dataframe
+2025-08-24 08:26:47,404:INFO:Initializing Ada Boost Classifier
+2025-08-24 08:26:47,443:INFO:Total runtime is 76.24801687399545 minutes
+2025-08-24 08:26:47,499:INFO:SubProcess create_model() called ==================================
+2025-08-24 08:26:47,501:INFO:Initializing create_model()
+2025-08-24 08:26:47,502:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001D6EBD8B010>, estimator=ada, fold=StratifiedKFold(n_splits=4, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001D73A8AEE10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-24 08:26:47,502:INFO:Checking exceptions
+2025-08-24 08:26:47,503:INFO:Importing libraries
+2025-08-24 08:26:47,604:INFO:Copying training dataset
+2025-08-24 08:26:49,528:INFO:Defining folds
+2025-08-24 08:26:49,528:INFO:Declaring metric variables
+2025-08-24 08:26:49,534:INFO:Importing untrained model
+2025-08-24 08:26:49,542:INFO:Ada Boost Classifier Imported successfully
+2025-08-24 08:26:49,554:INFO:Starting cross validation
+2025-08-24 08:26:49,584:INFO:Cross validating with StratifiedKFold(n_splits=4, random_state=None, shuffle=False), n_jobs=-1
+2025-08-24 08:28:44,595:WARNING:C:\Users\Kelvi Orloviki\anaconda3\envs\v-11\Lib\site-packages\sklearn\ensemble\_weight_boosting.py:519: FutureWarning: The SAMME.R algorithm (the default) is deprecated and will be removed in 1.6. Use the SAMME algorithm to circumvent this warning.
+  warnings.warn(
+
+2025-08-24 08:28:44,949:WARNING:C:\Users\Kelvi Orloviki\anaconda3\envs\v-11\Lib\site-packages\sklearn\ensemble\_weight_boosting.py:519: FutureWarning: The SAMME.R algorithm (the default) is deprecated and will be removed in 1.6. Use the SAMME algorithm to circumvent this warning.
+  warnings.warn(
+
+2025-08-24 08:28:45,347:WARNING:C:\Users\Kelvi Orloviki\anaconda3\envs\v-11\Lib\site-packages\sklearn\ensemble\_weight_boosting.py:519: FutureWarning: The SAMME.R algorithm (the default) is deprecated and will be removed in 1.6. Use the SAMME algorithm to circumvent this warning.
+  warnings.warn(
+
+2025-08-24 08:28:46,446:WARNING:C:\Users\Kelvi Orloviki\anaconda3\envs\v-11\Lib\site-packages\sklearn\ensemble\_weight_boosting.py:519: FutureWarning: The SAMME.R algorithm (the default) is deprecated and will be removed in 1.6. Use the SAMME algorithm to circumvent this warning.
+  warnings.warn(
+
+2025-08-24 08:29:04,756:INFO:Calculating mean and std
+2025-08-24 08:29:04,768:INFO:Creating metrics dataframe
+2025-08-24 08:29:04,827:INFO:Uploading results into container
+2025-08-24 08:29:04,830:INFO:Uploading model into container now
+2025-08-24 08:29:04,832:INFO:_master_model_container: 9
+2025-08-24 08:29:04,832:INFO:_display_container: 2
+2025-08-24 08:29:04,835:INFO:AdaBoostClassifier(algorithm='SAMME.R', estimator=None, learning_rate=1.0,
+                   n_estimators=50, random_state=123)
+2025-08-24 08:29:04,836:INFO:create_model() successfully completed......................................
+2025-08-24 08:29:05,218:INFO:SubProcess create_model() end ==================================
+2025-08-24 08:29:05,218:INFO:Creating metrics dataframe
+2025-08-24 08:29:05,499:INFO:Initializing Gradient Boosting Classifier
+2025-08-24 08:29:05,499:INFO:Total runtime is 78.5495738863945 minutes
+2025-08-24 08:29:05,510:INFO:SubProcess create_model() called ==================================
+2025-08-24 08:29:05,511:INFO:Initializing create_model()
+2025-08-24 08:29:05,511:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001D6EBD8B010>, estimator=gbc, fold=StratifiedKFold(n_splits=4, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001D73A8AEE10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-24 08:29:05,512:INFO:Checking exceptions
+2025-08-24 08:29:05,512:INFO:Importing libraries
+2025-08-24 08:29:05,513:INFO:Copying training dataset
+2025-08-24 08:29:06,222:INFO:Defining folds
+2025-08-24 08:29:06,222:INFO:Declaring metric variables
+2025-08-24 08:29:06,232:INFO:Importing untrained model
+2025-08-24 08:29:06,242:INFO:Gradient Boosting Classifier Imported successfully
+2025-08-24 08:29:06,319:INFO:Starting cross validation
+2025-08-24 08:29:06,328:INFO:Cross validating with StratifiedKFold(n_splits=4, random_state=None, shuffle=False), n_jobs=-1
+2025-08-24 08:33:27,443:INFO:Calculating mean and std
+2025-08-24 08:33:27,451:INFO:Creating metrics dataframe
+2025-08-24 08:33:27,488:INFO:Uploading results into container
+2025-08-24 08:33:27,490:INFO:Uploading model into container now
+2025-08-24 08:33:27,578:INFO:_master_model_container: 10
+2025-08-24 08:33:27,579:INFO:_display_container: 2
+2025-08-24 08:33:27,586:INFO:GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.1, loss='log_loss', max_depth=3,
+                           max_features=None, max_leaf_nodes=None,
+                           min_impurity_decrease=0.0, min_samples_leaf=1,
+                           min_samples_split=2, min_weight_fraction_leaf=0.0,
+                           n_estimators=100, n_iter_no_change=None,
+                           random_state=123, subsample=1.0, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False)
+2025-08-24 08:33:27,588:INFO:create_model() successfully completed......................................
+2025-08-24 08:33:27,831:INFO:SubProcess create_model() end ==================================
+2025-08-24 08:33:27,831:INFO:Creating metrics dataframe
+2025-08-24 08:33:27,960:INFO:Initializing Linear Discriminant Analysis
+2025-08-24 08:33:27,961:INFO:Total runtime is 82.92393045028051 minutes
+2025-08-24 08:33:27,975:INFO:SubProcess create_model() called ==================================
+2025-08-24 08:33:27,976:INFO:Initializing create_model()
+2025-08-24 08:33:27,977:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001D6EBD8B010>, estimator=lda, fold=StratifiedKFold(n_splits=4, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001D73A8AEE10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-24 08:33:27,977:INFO:Checking exceptions
+2025-08-24 08:33:27,977:INFO:Importing libraries
+2025-08-24 08:33:27,977:INFO:Copying training dataset
+2025-08-24 08:33:28,567:INFO:Defining folds
+2025-08-24 08:33:28,568:INFO:Declaring metric variables
+2025-08-24 08:33:28,580:INFO:Importing untrained model
+2025-08-24 08:33:28,593:INFO:Linear Discriminant Analysis Imported successfully
+2025-08-24 08:33:28,612:INFO:Starting cross validation
+2025-08-24 08:33:28,620:INFO:Cross validating with StratifiedKFold(n_splits=4, random_state=None, shuffle=False), n_jobs=-1
+2025-08-24 08:36:46,839:INFO:Calculating mean and std
+2025-08-24 08:36:49,333:INFO:Creating metrics dataframe
+2025-08-24 08:36:50,835:INFO:Uploading results into container
+2025-08-24 08:36:50,933:INFO:Uploading model into container now
+2025-08-24 08:36:51,351:INFO:_master_model_container: 11
+2025-08-24 08:36:51,351:INFO:_display_container: 2
+2025-08-24 08:36:52,354:INFO:LinearDiscriminantAnalysis(covariance_estimator=None, n_components=None,
+                           priors=None, shrinkage=None, solver='svd',
+                           store_covariance=False, tol=0.0001)
+2025-08-24 08:36:52,805:INFO:create_model() successfully completed......................................
+2025-08-24 08:37:21,538:INFO:SubProcess create_model() end ==================================
+2025-08-24 08:37:21,538:INFO:Creating metrics dataframe
+2025-08-24 08:37:22,593:INFO:Initializing Extra Trees Classifier
+2025-08-24 08:37:22,634:INFO:Total runtime is 86.83448428710302 minutes
+2025-08-24 08:37:22,656:INFO:SubProcess create_model() called ==================================
+2025-08-24 08:37:22,704:INFO:Initializing create_model()
+2025-08-24 08:37:22,749:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001D6EBD8B010>, estimator=et, fold=StratifiedKFold(n_splits=4, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001D73A8AEE10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-24 08:37:22,749:INFO:Checking exceptions
+2025-08-24 08:37:22,750:INFO:Importing libraries
+2025-08-24 08:37:23,183:INFO:Copying training dataset
+2025-08-24 08:37:28,385:INFO:Defining folds
+2025-08-24 08:37:28,385:INFO:Declaring metric variables
+2025-08-24 08:37:28,392:INFO:Importing untrained model
+2025-08-24 08:37:28,399:INFO:Extra Trees Classifier Imported successfully
+2025-08-24 08:37:28,410:INFO:Starting cross validation
+2025-08-24 08:37:28,495:INFO:Cross validating with StratifiedKFold(n_splits=4, random_state=None, shuffle=False), n_jobs=-1
+2025-08-24 08:41:18,532:INFO:Calculating mean and std
+2025-08-24 08:41:19,620:INFO:Creating metrics dataframe
+2025-08-24 08:41:20,008:INFO:Uploading results into container
+2025-08-24 08:41:20,088:INFO:Uploading model into container now
+2025-08-24 08:41:20,249:INFO:_master_model_container: 12
+2025-08-24 08:41:20,249:INFO:_display_container: 2
+2025-08-24 08:41:20,387:INFO:ExtraTreesClassifier(bootstrap=False, ccp_alpha=0.0, class_weight=None,
+                     criterion='gini', max_depth=None, max_features='sqrt',
+                     max_leaf_nodes=None, max_samples=None,
+                     min_impurity_decrease=0.0, min_samples_leaf=1,
+                     min_samples_split=2, min_weight_fraction_leaf=0.0,
+                     monotonic_cst=None, n_estimators=100, n_jobs=-1,
+                     oob_score=False, random_state=123, verbose=0,
+                     warm_start=False)
+2025-08-24 08:41:20,387:INFO:create_model() successfully completed......................................
+2025-08-24 08:41:36,015:INFO:SubProcess create_model() end ==================================
+2025-08-24 08:41:36,016:INFO:Creating metrics dataframe
+2025-08-24 08:41:36,763:INFO:Initializing Light Gradient Boosting Machine
+2025-08-24 08:41:36,822:INFO:Total runtime is 91.07066861788432 minutes
+2025-08-24 08:41:36,926:INFO:SubProcess create_model() called ==================================
+2025-08-24 08:41:36,955:INFO:Initializing create_model()
+2025-08-24 08:41:36,956:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001D6EBD8B010>, estimator=lightgbm, fold=StratifiedKFold(n_splits=4, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001D73A8AEE10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-24 08:41:36,956:INFO:Checking exceptions
+2025-08-24 08:41:36,956:INFO:Importing libraries
+2025-08-24 08:41:37,015:INFO:Copying training dataset
+2025-08-24 08:41:41,377:INFO:Defining folds
+2025-08-24 08:41:41,377:INFO:Declaring metric variables
+2025-08-24 08:41:41,383:INFO:Importing untrained model
+2025-08-24 08:41:41,435:INFO:Light Gradient Boosting Machine Imported successfully
+2025-08-24 08:41:41,519:INFO:Starting cross validation
+2025-08-24 08:41:41,532:INFO:Cross validating with StratifiedKFold(n_splits=4, random_state=None, shuffle=False), n_jobs=-1
+2025-08-24 08:43:53,119:INFO:Calculating mean and std
+2025-08-24 08:43:53,123:INFO:Creating metrics dataframe
+2025-08-24 08:43:53,130:INFO:Uploading results into container
+2025-08-24 08:43:53,132:INFO:Uploading model into container now
+2025-08-24 08:43:53,133:INFO:_master_model_container: 13
+2025-08-24 08:43:53,133:INFO:_display_container: 2
+2025-08-24 08:43:53,135:INFO:LGBMClassifier(boosting_type='gbdt', class_weight=None, colsample_bytree=1.0,
+               importance_type='split', learning_rate=0.1, max_depth=-1,
+               min_child_samples=20, min_child_weight=0.001, min_split_gain=0.0,
+               n_estimators=100, n_jobs=-1, num_leaves=31, objective=None,
+               random_state=123, reg_alpha=0.0, reg_lambda=0.0, subsample=1.0,
+               subsample_for_bin=200000, subsample_freq=0)
+2025-08-24 08:43:53,135:INFO:create_model() successfully completed......................................
+2025-08-24 08:43:54,028:INFO:SubProcess create_model() end ==================================
+2025-08-24 08:43:54,028:INFO:Creating metrics dataframe
+2025-08-24 08:43:54,350:INFO:Initializing Dummy Classifier
+2025-08-24 08:43:54,352:INFO:Total runtime is 93.36377760966619 minutes
+2025-08-24 08:43:54,367:INFO:SubProcess create_model() called ==================================
+2025-08-24 08:43:54,369:INFO:Initializing create_model()
+2025-08-24 08:43:54,370:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001D6EBD8B010>, estimator=dummy, fold=StratifiedKFold(n_splits=4, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001D73A8AEE10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-24 08:43:54,370:INFO:Checking exceptions
+2025-08-24 08:43:54,371:INFO:Importing libraries
+2025-08-24 08:43:54,371:INFO:Copying training dataset
+2025-08-24 08:43:55,021:INFO:Defining folds
+2025-08-24 08:43:55,022:INFO:Declaring metric variables
+2025-08-24 08:43:55,060:INFO:Importing untrained model
+2025-08-24 08:43:55,097:INFO:Dummy Classifier Imported successfully
+2025-08-24 08:43:55,134:INFO:Starting cross validation
+2025-08-24 08:43:55,140:INFO:Cross validating with StratifiedKFold(n_splits=4, random_state=None, shuffle=False), n_jobs=-1
+2025-08-24 08:45:37,907:WARNING:C:\Users\Kelvi Orloviki\anaconda3\envs\v-11\Lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2025-08-24 08:45:38,057:WARNING:C:\Users\Kelvi Orloviki\anaconda3\envs\v-11\Lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2025-08-24 08:45:39,058:WARNING:C:\Users\Kelvi Orloviki\anaconda3\envs\v-11\Lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2025-08-24 08:45:40,977:WARNING:C:\Users\Kelvi Orloviki\anaconda3\envs\v-11\Lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2025-08-24 08:45:42,301:INFO:Calculating mean and std
+2025-08-24 08:45:43,063:INFO:Creating metrics dataframe
+2025-08-24 08:45:43,112:INFO:Uploading results into container
+2025-08-24 08:45:43,114:INFO:Uploading model into container now
+2025-08-24 08:45:43,145:INFO:_master_model_container: 14
+2025-08-24 08:45:43,146:INFO:_display_container: 2
+2025-08-24 08:45:43,235:INFO:DummyClassifier(constant=None, random_state=123, strategy='prior')
+2025-08-24 08:45:43,236:INFO:create_model() successfully completed......................................
+2025-08-24 08:45:53,757:INFO:SubProcess create_model() end ==================================
+2025-08-24 08:45:53,778:INFO:Creating metrics dataframe
+2025-08-24 08:45:54,259:INFO:Initializing create_model()
+2025-08-24 08:45:54,260:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001D6EBD8B010>, estimator=LogisticRegression(C=1.0, class_weight=None, dual=False, fit_intercept=True,
+                   intercept_scaling=1, l1_ratio=None, max_iter=1000,
+                   multi_class='auto', n_jobs=None, penalty='l2',
+                   random_state=123, solver='lbfgs', tol=0.0001, verbose=0,
+                   warm_start=False), fold=StratifiedKFold(n_splits=4, random_state=None, shuffle=False), round=4, cross_validation=False, predict=False, fit_kwargs={}, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-24 08:45:54,302:INFO:Checking exceptions
+2025-08-24 08:45:54,745:INFO:Importing libraries
+2025-08-24 08:45:54,745:INFO:Copying training dataset
+2025-08-24 08:45:55,508:INFO:Defining folds
+2025-08-24 08:45:55,508:INFO:Declaring metric variables
+2025-08-24 08:45:55,508:INFO:Importing untrained model
+2025-08-24 08:45:55,509:INFO:Declaring custom model
+2025-08-24 08:45:55,510:INFO:Logistic Regression Imported successfully
+2025-08-24 08:45:55,514:INFO:Cross validation set to False
+2025-08-24 08:45:55,515:INFO:Fitting Model
+2025-08-24 08:46:51,234:INFO:LogisticRegression(C=1.0, class_weight=None, dual=False, fit_intercept=True,
+                   intercept_scaling=1, l1_ratio=None, max_iter=1000,
+                   multi_class='auto', n_jobs=None, penalty='l2',
+                   random_state=123, solver='lbfgs', tol=0.0001, verbose=0,
+                   warm_start=False)
+2025-08-24 08:46:51,235:INFO:create_model() successfully completed......................................
+2025-08-24 08:46:51,614:INFO:_master_model_container: 14
+2025-08-24 08:46:51,615:INFO:_display_container: 2
+2025-08-24 08:46:51,618:INFO:LogisticRegression(C=1.0, class_weight=None, dual=False, fit_intercept=True,
+                   intercept_scaling=1, l1_ratio=None, max_iter=1000,
+                   multi_class='auto', n_jobs=None, penalty='l2',
+                   random_state=123, solver='lbfgs', tol=0.0001, verbose=0,
+                   warm_start=False)
+2025-08-24 08:46:51,618:INFO:compare_models() successfully completed......................................
+2025-08-24 08:46:52,204:INFO:Initializing create_model()
+2025-08-24 08:46:52,204:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001D6EBD8B010>, estimator=lightgbm, fold=None, round=4, cross_validation=True, predict=True, fit_kwargs=None, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=True, system=True, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-24 08:46:52,204:INFO:Checking exceptions
+2025-08-24 08:46:52,713:INFO:Importing libraries
+2025-08-24 08:46:52,714:INFO:Copying training dataset
+2025-08-24 08:46:53,397:INFO:Defining folds
+2025-08-24 08:46:53,398:INFO:Declaring metric variables
+2025-08-24 08:46:53,403:INFO:Importing untrained model
+2025-08-24 08:46:53,515:INFO:Light Gradient Boosting Machine Imported successfully
+2025-08-24 08:46:53,647:INFO:Starting cross validation
+2025-08-24 08:46:53,657:INFO:Cross validating with StratifiedKFold(n_splits=5, random_state=None, shuffle=False), n_jobs=-1
+2025-08-24 08:49:45,982:INFO:Calculating mean and std
+2025-08-24 08:49:45,992:INFO:Creating metrics dataframe
+2025-08-24 08:49:46,015:INFO:Finalizing model
+2025-08-24 08:50:44,880:INFO:[LightGBM] [Warning] Found whitespace in feature_names, replace with underlines
+2025-08-24 08:50:44,977:INFO:[LightGBM] [Info] Number of positive: 46914, number of negative: 553086
+2025-08-24 08:50:45,268:INFO:[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.122073 seconds.
+2025-08-24 08:50:45,269:INFO:You can set `force_row_wise=true` to remove the overhead.
+2025-08-24 08:50:45,269:INFO:And if memory is not enough, you can set `force_col_wise=true`.
+2025-08-24 08:50:45,357:INFO:[LightGBM] [Info] Total Bins 652
+2025-08-24 08:50:45,357:INFO:[LightGBM] [Info] Number of data points in the train set: 600000, number of used features: 30
+2025-08-24 08:50:45,365:INFO:[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.078190 -> initscore=-2.467197
+2025-08-24 08:50:45,366:INFO:[LightGBM] [Info] Start training from score -2.467197
+2025-08-24 08:50:45,465:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:45,499:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:45,535:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:45,588:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:45,626:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:45,664:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:45,709:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:45,753:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:45,805:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:45,848:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:45,882:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:45,922:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:45,955:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:45,985:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:46,011:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:46,046:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:46,091:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:46,133:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:46,160:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:46,195:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:46,230:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:46,261:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:46,296:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:46,353:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:46,403:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:46,453:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:46,486:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:46,513:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:46,543:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:46,588:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:46,634:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:46,682:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:46,730:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:46,779:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:46,817:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:46,847:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:46,890:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:46,948:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:46,990:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:47,034:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:47,085:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:47,113:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:47,145:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:47,281:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:47,319:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:47,382:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:47,408:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:47,439:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:47,465:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:47,489:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:47,516:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:47,553:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:47,588:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:47,613:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:47,639:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:47,664:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:47,691:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:47,720:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:47,745:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:47,778:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:47,809:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:47,836:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:47,870:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:47,900:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:47,928:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:47,952:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:47,977:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:48,008:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:48,041:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:48,070:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:48,094:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:48,117:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:48,157:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:48,191:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:48,234:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:48,326:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:48,355:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:48,380:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:48,422:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:48,452:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:48,481:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:48,511:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:48,541:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:48,570:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:48,599:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:48,624:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:48,654:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:48,685:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:48,711:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:48,821:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:48,854:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:48,898:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:48,939:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:48,990:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:49,028:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:49,058:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:49,083:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:49,118:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:49,143:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:49,169:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 08:50:49,426:INFO:Uploading results into container
+2025-08-24 08:50:49,427:INFO:Uploading model into container now
+2025-08-24 08:50:49,585:INFO:_master_model_container: 15
+2025-08-24 08:50:49,586:INFO:_display_container: 3
+2025-08-24 08:50:49,594:INFO:LGBMClassifier(boosting_type='gbdt', class_weight=None, colsample_bytree=1.0,
+               importance_type='split', learning_rate=0.1, max_depth=-1,
+               min_child_samples=20, min_child_weight=0.001, min_split_gain=0.0,
+               n_estimators=100, n_jobs=-1, num_leaves=31, objective=None,
+               random_state=123, reg_alpha=0.0, reg_lambda=0.0, subsample=1.0,
+               subsample_for_bin=200000, subsample_freq=0)
+2025-08-24 08:50:49,595:INFO:create_model() successfully completed......................................
+2025-08-24 08:50:50,091:INFO:Initializing tune_model()
+2025-08-24 08:50:50,191:INFO:tune_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001D6EBD8B010>, estimator=LGBMClassifier(boosting_type='gbdt', class_weight=None, colsample_bytree=1.0,
+               importance_type='split', learning_rate=0.1, max_depth=-1,
+               min_child_samples=20, min_child_weight=0.001, min_split_gain=0.0,
+               n_estimators=100, n_jobs=-1, num_leaves=31, objective=None,
+               random_state=123, reg_alpha=0.0, reg_lambda=0.0, subsample=1.0,
+               subsample_for_bin=200000, subsample_freq=0), fold=None, round=4, n_iter=10, custom_grid=None, optimize=Accuracy, custom_scorer=None, search_library=scikit-learn, search_algorithm=None, early_stopping=False, early_stopping_max_iters=10, choose_better=True, fit_kwargs=None, groups=None, return_tuner=False, verbose=True, tuner_verbose=True, return_train_score=False, kwargs={})
+2025-08-24 08:50:50,191:INFO:Checking exceptions
+2025-08-24 08:50:50,426:INFO:Copying training dataset
+2025-08-24 08:50:50,773:INFO:Checking base model
+2025-08-24 08:50:50,774:INFO:Base model : Light Gradient Boosting Machine
+2025-08-24 08:50:50,839:INFO:Declaring metric variables
+2025-08-24 08:50:50,846:INFO:Defining Hyperparameters
+2025-08-24 08:50:50,967:INFO:Tuning with n_jobs=-1
+2025-08-24 08:50:50,967:INFO:Initializing RandomizedSearchCV
+2025-08-24 09:17:24,609:INFO:best_params: {'actual_estimator__reg_lambda': 0.1, 'actual_estimator__reg_alpha': 0.0001, 'actual_estimator__num_leaves': 10, 'actual_estimator__n_estimators': 180, 'actual_estimator__min_split_gain': 0.7, 'actual_estimator__min_child_samples': 96, 'actual_estimator__learning_rate': 0.05, 'actual_estimator__feature_fraction': 0.9, 'actual_estimator__bagging_freq': 4, 'actual_estimator__bagging_fraction': 0.6}
+2025-08-24 09:17:28,495:INFO:Hyperparameter search completed
+2025-08-24 09:17:28,666:INFO:SubProcess create_model() called ==================================
+2025-08-24 09:17:30,804:INFO:Initializing create_model()
+2025-08-24 09:17:30,971:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001D6EBD8B010>, estimator=LGBMClassifier(boosting_type='gbdt', class_weight=None, colsample_bytree=1.0,
+               importance_type='split', learning_rate=0.1, max_depth=-1,
+               min_child_samples=20, min_child_weight=0.001, min_split_gain=0.0,
+               n_estimators=100, n_jobs=-1, num_leaves=31, objective=None,
+               random_state=123, reg_alpha=0.0, reg_lambda=0.0, subsample=1.0,
+               subsample_for_bin=200000, subsample_freq=0), fold=StratifiedKFold(n_splits=5, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=True, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001D6EBB79310>, model_only=True, return_train_score=False, error_score=0.0, kwargs={'reg_lambda': 0.1, 'reg_alpha': 0.0001, 'num_leaves': 10, 'n_estimators': 180, 'min_split_gain': 0.7, 'min_child_samples': 96, 'learning_rate': 0.05, 'feature_fraction': 0.9, 'bagging_freq': 4, 'bagging_fraction': 0.6})
+2025-08-24 09:17:30,978:INFO:Checking exceptions
+2025-08-24 09:17:31,409:INFO:Importing libraries
+2025-08-24 09:17:31,719:INFO:Copying training dataset
+2025-08-24 09:17:53,450:INFO:Defining folds
+2025-08-24 09:17:53,559:INFO:Declaring metric variables
+2025-08-24 09:17:56,818:INFO:Importing untrained model
+2025-08-24 09:17:56,819:INFO:Declaring custom model
+2025-08-24 09:17:58,397:INFO:Light Gradient Boosting Machine Imported successfully
+2025-08-24 09:17:59,119:INFO:Starting cross validation
+2025-08-24 09:18:00,731:INFO:Cross validating with StratifiedKFold(n_splits=5, random_state=None, shuffle=False), n_jobs=-1
+2025-08-24 09:22:09,730:INFO:Calculating mean and std
+2025-08-24 09:22:14,022:INFO:Creating metrics dataframe
+2025-08-24 09:22:21,027:INFO:Finalizing model
+2025-08-24 09:23:20,633:INFO:[LightGBM] [Warning] feature_fraction is set=0.9, colsample_bytree=1.0 will be ignored. Current value: feature_fraction=0.9
+2025-08-24 09:23:20,643:INFO:[LightGBM] [Warning] bagging_fraction is set=0.6, subsample=1.0 will be ignored. Current value: bagging_fraction=0.6
+2025-08-24 09:23:20,644:INFO:[LightGBM] [Warning] bagging_freq is set=4, subsample_freq=0 will be ignored. Current value: bagging_freq=4
+2025-08-24 09:23:23,266:INFO:[LightGBM] [Warning] Found whitespace in feature_names, replace with underlines
+2025-08-24 09:23:23,333:INFO:[LightGBM] [Warning] feature_fraction is set=0.9, colsample_bytree=1.0 will be ignored. Current value: feature_fraction=0.9
+2025-08-24 09:23:23,350:INFO:[LightGBM] [Warning] bagging_fraction is set=0.6, subsample=1.0 will be ignored. Current value: bagging_fraction=0.6
+2025-08-24 09:23:23,350:INFO:[LightGBM] [Warning] bagging_freq is set=4, subsample_freq=0 will be ignored. Current value: bagging_freq=4
+2025-08-24 09:23:23,355:INFO:[LightGBM] [Info] Number of positive: 46914, number of negative: 553086
+2025-08-24 09:23:23,642:INFO:[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.120727 seconds.
+2025-08-24 09:23:23,642:INFO:You can set `force_row_wise=true` to remove the overhead.
+2025-08-24 09:23:23,643:INFO:And if memory is not enough, you can set `force_col_wise=true`.
+2025-08-24 09:23:23,677:INFO:[LightGBM] [Info] Total Bins 652
+2025-08-24 09:23:23,678:INFO:[LightGBM] [Info] Number of data points in the train set: 600000, number of used features: 30
+2025-08-24 09:23:23,762:INFO:[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.078190 -> initscore=-2.467197
+2025-08-24 09:23:23,763:INFO:[LightGBM] [Info] Start training from score -2.467197
+2025-08-24 09:23:24,437:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:24,510:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:24,532:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:24,555:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:24,757:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:24,779:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:24,800:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:24,822:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:24,898:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:24,927:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:24,964:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:24,999:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:25,282:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:25,303:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:25,326:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:25,424:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:25,462:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:25,496:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:25,527:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:25,594:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:25,621:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:25,657:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:25,825:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:25,846:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:25,910:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:25,985:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:26,022:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:26,055:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:26,091:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:26,196:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:26,217:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:26,239:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:26,260:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:26,374:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:26,411:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:26,448:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:26,591:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:26,612:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:26,633:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:26,656:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:26,833:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:26,918:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:26,985:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:27,021:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:27,054:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:27,090:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:27,179:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:27,202:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:27,223:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:27,260:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:27,336:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:27,371:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:27,399:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:27,423:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:27,474:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:27,494:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:27,517:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:27,538:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:27,609:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:27,646:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:27,679:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:27,730:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:27,813:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:27,849:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:27,885:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:28,041:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:28,135:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:28,169:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:28,239:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:28,273:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:28,317:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:28,346:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:28,396:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:28,433:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:28,467:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:28,502:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:28,575:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:28,599:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:28,621:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:28,643:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:28,702:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:28,724:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:28,751:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:28,788:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:28,863:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:28,899:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:28,932:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:28,961:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:29,013:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:29,041:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:29,061:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:29,094:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:29,157:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:29,193:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:29,245:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:29,306:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:29,363:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:29,394:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:29,427:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:29,452:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:29,502:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:29,523:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:29,544:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:29,580:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:29,638:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:29,659:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:29,681:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:29,706:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:29,757:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:29,777:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:29,812:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:29,840:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:29,934:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:29,963:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:29,994:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:30,029:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:30,095:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:30,121:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:30,146:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:30,186:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:30,251:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:30,275:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:30,315:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:30,350:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:30,407:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:30,458:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:30,486:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:30,519:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:30,596:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:30,637:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:30,661:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:30,726:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:30,788:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:30,821:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:30,857:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:30,893:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:30,952:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:30,983:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:31,144:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:31,181:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:31,237:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:31,264:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:31,287:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:31,315:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:31,382:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:31,406:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:31,432:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:31,471:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:31,526:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:31,610:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:31,639:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:31,669:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:31,738:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:31,761:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:31,786:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:31,813:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:31,970:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:32,005:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:32,039:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:32,073:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:32,143:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:32,172:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:32,206:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:32,240:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:32,317:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:32,355:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:32,393:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:32,431:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:32,507:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:32,541:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:32,593:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:32,593:INFO:[LightGBM] [Warning] Stopped training because there are no more leaves that meet the split requirements
+2025-08-24 09:23:32,622:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:23:34,533:INFO:Uploading results into container
+2025-08-24 09:23:34,582:INFO:Uploading model into container now
+2025-08-24 09:23:35,926:INFO:_master_model_container: 16
+2025-08-24 09:23:35,926:INFO:_display_container: 4
+2025-08-24 09:23:35,948:INFO:LGBMClassifier(bagging_fraction=0.6, bagging_freq=4, boosting_type='gbdt',
+               class_weight=None, colsample_bytree=1.0, feature_fraction=0.9,
+               importance_type='split', learning_rate=0.05, max_depth=-1,
+               min_child_samples=96, min_child_weight=0.001, min_split_gain=0.7,
+               n_estimators=180, n_jobs=-1, num_leaves=10, objective=None,
+               random_state=123, reg_alpha=0.0001, reg_lambda=0.1,
+               subsample=1.0, subsample_for_bin=200000, subsample_freq=0)
+2025-08-24 09:23:35,948:INFO:create_model() successfully completed......................................
+2025-08-24 09:24:29,855:INFO:SubProcess create_model() end ==================================
+2025-08-24 09:24:29,855:INFO:choose_better activated
+2025-08-24 09:24:29,899:INFO:SubProcess create_model() called ==================================
+2025-08-24 09:24:29,903:INFO:Initializing create_model()
+2025-08-24 09:24:29,905:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001D6EBD8B010>, estimator=LGBMClassifier(boosting_type='gbdt', class_weight=None, colsample_bytree=1.0,
+               importance_type='split', learning_rate=0.1, max_depth=-1,
+               min_child_samples=20, min_child_weight=0.001, min_split_gain=0.0,
+               n_estimators=100, n_jobs=-1, num_leaves=31, objective=None,
+               random_state=123, reg_alpha=0.0, reg_lambda=0.0, subsample=1.0,
+               subsample_for_bin=200000, subsample_freq=0), fold=StratifiedKFold(n_splits=5, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-24 09:24:29,905:INFO:Checking exceptions
+2025-08-24 09:24:29,949:INFO:Importing libraries
+2025-08-24 09:24:30,056:INFO:Copying training dataset
+2025-08-24 09:24:35,470:INFO:Defining folds
+2025-08-24 09:24:35,470:INFO:Declaring metric variables
+2025-08-24 09:24:35,471:INFO:Importing untrained model
+2025-08-24 09:24:35,471:INFO:Declaring custom model
+2025-08-24 09:24:35,474:INFO:Light Gradient Boosting Machine Imported successfully
+2025-08-24 09:24:35,474:INFO:Starting cross validation
+2025-08-24 09:24:35,583:INFO:Cross validating with StratifiedKFold(n_splits=5, random_state=None, shuffle=False), n_jobs=-1
+2025-08-24 09:27:27,202:INFO:Calculating mean and std
+2025-08-24 09:27:27,503:INFO:Creating metrics dataframe
+2025-08-24 09:27:28,060:INFO:Finalizing model
+2025-08-24 09:28:20,767:INFO:[LightGBM] [Warning] Found whitespace in feature_names, replace with underlines
+2025-08-24 09:28:20,770:INFO:[LightGBM] [Info] Number of positive: 46914, number of negative: 553086
+2025-08-24 09:28:21,011:INFO:[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.097362 seconds.
+2025-08-24 09:28:21,012:INFO:You can set `force_row_wise=true` to remove the overhead.
+2025-08-24 09:28:21,012:INFO:And if memory is not enough, you can set `force_col_wise=true`.
+2025-08-24 09:28:21,055:INFO:[LightGBM] [Info] Total Bins 652
+2025-08-24 09:28:21,074:INFO:[LightGBM] [Info] Number of data points in the train set: 600000, number of used features: 30
+2025-08-24 09:28:21,083:INFO:[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.078190 -> initscore=-2.467197
+2025-08-24 09:28:21,085:INFO:[LightGBM] [Info] Start training from score -2.467197
+2025-08-24 09:28:21,122:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:21,148:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:21,181:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:21,225:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:21,265:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:21,295:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:21,336:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:21,368:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:21,406:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:21,443:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:21,485:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:21,518:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:21,553:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:21,579:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:21,604:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:21,650:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:21,681:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:21,711:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:21,736:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:21,772:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:21,797:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:21,833:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:21,869:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:21,908:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:21,950:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:22,006:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:22,044:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:22,074:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:22,114:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:22,164:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:22,202:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:22,234:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:22,276:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:22,319:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:22,352:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:22,383:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:22,412:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:22,451:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:22,485:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:22,514:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:22,551:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:22,586:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:22,616:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:22,650:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:22,678:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:22,717:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:22,747:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:22,781:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:22,811:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:22,837:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:22,870:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:22,929:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:22,983:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:23,026:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:23,068:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:23,096:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:23,127:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:23,159:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:23,193:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:23,230:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:23,256:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:23,289:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:23,328:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:23,366:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:23,413:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:23,442:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:23,478:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:23,525:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:23,572:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:23,608:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:23,637:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:23,667:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:23,726:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:23,772:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:23,829:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:23,874:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:23,913:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:23,949:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:24,015:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:24,065:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:24,103:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:24,139:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:24,192:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:24,228:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:24,265:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:24,301:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:24,339:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:24,379:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:24,420:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:24,471:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:24,508:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:24,540:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:24,568:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:24,606:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:24,652:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:24,699:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:24,739:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:24,792:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:24,828:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:24,869:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2025-08-24 09:28:25,139:INFO:Uploading results into container
+2025-08-24 09:28:25,140:INFO:Uploading model into container now
+2025-08-24 09:28:25,308:INFO:_master_model_container: 17
+2025-08-24 09:28:25,308:INFO:_display_container: 5
+2025-08-24 09:28:25,356:INFO:LGBMClassifier(boosting_type='gbdt', class_weight=None, colsample_bytree=1.0,
+               importance_type='split', learning_rate=0.1, max_depth=-1,
+               min_child_samples=20, min_child_weight=0.001, min_split_gain=0.0,
+               n_estimators=100, n_jobs=-1, num_leaves=31, objective=None,
+               random_state=123, reg_alpha=0.0, reg_lambda=0.0, subsample=1.0,
+               subsample_for_bin=200000, subsample_freq=0)
+2025-08-24 09:28:25,356:INFO:create_model() successfully completed......................................
+2025-08-24 09:28:40,677:INFO:SubProcess create_model() end ==================================
+2025-08-24 09:28:40,679:INFO:LGBMClassifier(boosting_type='gbdt', class_weight=None, colsample_bytree=1.0,
+               importance_type='split', learning_rate=0.1, max_depth=-1,
+               min_child_samples=20, min_child_weight=0.001, min_split_gain=0.0,
+               n_estimators=100, n_jobs=-1, num_leaves=31, objective=None,
+               random_state=123, reg_alpha=0.0, reg_lambda=0.0, subsample=1.0,
+               subsample_for_bin=200000, subsample_freq=0) result for Accuracy is 1.0
+2025-08-24 09:28:40,680:INFO:LGBMClassifier(bagging_fraction=0.6, bagging_freq=4, boosting_type='gbdt',
+               class_weight=None, colsample_bytree=1.0, feature_fraction=0.9,
+               importance_type='split', learning_rate=0.05, max_depth=-1,
+               min_child_samples=96, min_child_weight=0.001, min_split_gain=0.7,
+               n_estimators=180, n_jobs=-1, num_leaves=10, objective=None,
+               random_state=123, reg_alpha=0.0001, reg_lambda=0.1,
+               subsample=1.0, subsample_for_bin=200000, subsample_freq=0) result for Accuracy is 1.0
+2025-08-24 09:28:40,681:INFO:LGBMClassifier(boosting_type='gbdt', class_weight=None, colsample_bytree=1.0,
+               importance_type='split', learning_rate=0.1, max_depth=-1,
+               min_child_samples=20, min_child_weight=0.001, min_split_gain=0.0,
+               n_estimators=100, n_jobs=-1, num_leaves=31, objective=None,
+               random_state=123, reg_alpha=0.0, reg_lambda=0.0, subsample=1.0,
+               subsample_for_bin=200000, subsample_freq=0) is best model
+2025-08-24 09:28:40,681:INFO:choose_better completed
+2025-08-24 09:28:40,761:INFO:Original model was better than the tuned model, hence it will be returned. NOTE: The display metrics are for the tuned model (not the original one).
+2025-08-24 09:28:41,506:INFO:_master_model_container: 17
+2025-08-24 09:28:41,507:INFO:_display_container: 4
+2025-08-24 09:28:41,511:INFO:LGBMClassifier(boosting_type='gbdt', class_weight=None, colsample_bytree=1.0,
+               importance_type='split', learning_rate=0.1, max_depth=-1,
+               min_child_samples=20, min_child_weight=0.001, min_split_gain=0.0,
+               n_estimators=100, n_jobs=-1, num_leaves=31, objective=None,
+               random_state=123, reg_alpha=0.0, reg_lambda=0.0, subsample=1.0,
+               subsample_for_bin=200000, subsample_freq=0)
+2025-08-24 09:28:41,512:INFO:tune_model() successfully completed......................................
+2025-08-24 09:28:42,188:INFO:Initializing plot_model()
+2025-08-24 09:28:42,189:INFO:plot_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001D6EBD8B010>, estimator=LGBMClassifier(boosting_type='gbdt', class_weight=None, colsample_bytree=1.0,
+               importance_type='split', learning_rate=0.1, max_depth=-1,
+               min_child_samples=20, min_child_weight=0.001, min_split_gain=0.0,
+               n_estimators=100, n_jobs=-1, num_leaves=31, objective=None,
+               random_state=123, reg_alpha=0.0, reg_lambda=0.0, subsample=1.0,
+               subsample_for_bin=200000, subsample_freq=0), plot=feature, scale=1, save=False, fold=None, fit_kwargs=None, plot_kwargs=None, groups=None, feature_name=None, label=False, verbose=True, system=True, display=None, display_format=None)
+2025-08-24 09:28:42,189:INFO:Checking exceptions
+2025-08-24 09:28:49,639:INFO:Preloading libraries
+2025-08-24 09:28:50,241:INFO:Copying training dataset
+2025-08-24 09:28:50,242:INFO:Plot type: feature
+2025-08-24 09:28:50,634:WARNING:No coef_ found. Trying feature_importances_
+2025-08-24 09:29:03,274:INFO:Visual Rendered Successfully
+2025-08-24 09:29:03,446:INFO:plot_model() successfully completed......................................
+2025-08-24 09:29:03,527:INFO:Initializing plot_model()
+2025-08-24 09:29:03,527:INFO:plot_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001D6EBD8B010>, estimator=LGBMClassifier(boosting_type='gbdt', class_weight=None, colsample_bytree=1.0,
+               importance_type='split', learning_rate=0.1, max_depth=-1,
+               min_child_samples=20, min_child_weight=0.001, min_split_gain=0.0,
+               n_estimators=100, n_jobs=-1, num_leaves=31, objective=None,
+               random_state=123, reg_alpha=0.0, reg_lambda=0.0, subsample=1.0,
+               subsample_for_bin=200000, subsample_freq=0), plot=auc, scale=1, save=False, fold=None, fit_kwargs=None, plot_kwargs=None, groups=None, feature_name=None, label=False, verbose=True, system=True, display=None, display_format=None)
+2025-08-24 09:29:03,527:INFO:Checking exceptions
+2025-08-24 09:29:03,712:INFO:Preloading libraries
+2025-08-24 09:29:03,723:INFO:Copying training dataset
+2025-08-24 09:29:03,724:INFO:Plot type: auc
+2025-08-24 09:29:06,626:INFO:Fitting Model
+2025-08-24 09:29:06,652:INFO:Scoring test/hold-out set
+2025-08-24 09:29:07,926:INFO:Visual Rendered Successfully
+2025-08-24 09:29:08,097:INFO:plot_model() successfully completed......................................
+2025-08-24 09:29:08,726:INFO:Initializing plot_model()
+2025-08-24 09:29:08,726:INFO:plot_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001D6EBD8B010>, estimator=LGBMClassifier(boosting_type='gbdt', class_weight=None, colsample_bytree=1.0,
+               importance_type='split', learning_rate=0.1, max_depth=-1,
+               min_child_samples=20, min_child_weight=0.001, min_split_gain=0.0,
+               n_estimators=100, n_jobs=-1, num_leaves=31, objective=None,
+               random_state=123, reg_alpha=0.0, reg_lambda=0.0, subsample=1.0,
+               subsample_for_bin=200000, subsample_freq=0), plot=confusion_matrix, scale=1, save=False, fold=None, fit_kwargs=None, plot_kwargs=None, groups=None, feature_name=None, label=False, verbose=True, system=True, display=None, display_format=None)
+2025-08-24 09:29:08,726:INFO:Checking exceptions
+2025-08-24 09:29:08,928:INFO:Preloading libraries
+2025-08-24 09:29:09,204:INFO:Copying training dataset
+2025-08-24 09:29:09,205:INFO:Plot type: confusion_matrix
+2025-08-24 09:29:11,579:INFO:Fitting Model
+2025-08-24 09:29:11,599:INFO:Scoring test/hold-out set
+2025-08-24 09:29:12,766:INFO:Visual Rendered Successfully
+2025-08-24 09:29:12,907:INFO:plot_model() successfully completed......................................
+2025-08-24 09:29:12,973:INFO:Initializing predict_model()
+2025-08-24 09:29:12,973:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001D6EBD8B010>, estimator=LGBMClassifier(boosting_type='gbdt', class_weight=None, colsample_bytree=1.0,
+               importance_type='split', learning_rate=0.1, max_depth=-1,
+               min_child_samples=20, min_child_weight=0.001, min_split_gain=0.0,
+               n_estimators=100, n_jobs=-1, num_leaves=31, objective=None,
+               random_state=123, reg_alpha=0.0, reg_lambda=0.0, subsample=1.0,
+               subsample_for_bin=200000, subsample_freq=0), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000001D736B91EE0>)
+2025-08-24 09:29:12,973:INFO:Checking exceptions
+2025-08-24 09:29:12,974:INFO:Preloading libraries
+2025-08-24 09:29:12,977:INFO:Set up data.
+2025-08-24 09:29:13,765:INFO:Set up index.
+2025-08-24 09:29:22,139:INFO:Initializing save_model()
+2025-08-24 09:29:22,139:INFO:save_model(model=LGBMClassifier(boosting_type='gbdt', class_weight=None, colsample_bytree=1.0,
+               importance_type='split', learning_rate=0.1, max_depth=-1,
+               min_child_samples=20, min_child_weight=0.001, min_split_gain=0.0,
+               n_estimators=100, n_jobs=-1, num_leaves=31, objective=None,
+               random_state=123, reg_alpha=0.0, reg_lambda=0.0, subsample=1.0,
+               subsample_for_bin=200000, subsample_freq=0), model_name=lightgbm_pipeline, prep_pipe_=Pipeline(memory=FastMemory(location=C:\Users\KELVIO~1\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(exclude=None,
+                                    include=['qtd_filhos', 'idade',
+                                             'tempo_emprego',
+                                             'qt_pessoas_residencia', 'renda'],
+                                    transformer=SimpleImputer(add_indicator=False,
+                                                              copy=True,
+                                                              fill_value=None,
+                                                              keep_empty_features=False,
+                                                              missing_values=nan,
+                                                              strategy='mea...
+                                                              handle_unknown='value',
+                                                              return_df=True,
+                                                              use_cat_names=True,
+                                                              verbose=0))),
+                ('transformation',
+                 TransformerWrapper(exclude=None, include=None,
+                                    transformer=PowerTransformer(copy=True,
+                                                                 method='yeo-johnson',
+                                                                 standardize=False))),
+                ('normalize',
+                 TransformerWrapper(exclude=None, include=None,
+                                    transformer=StandardScaler(copy=True,
+                                                               with_mean=True,
+                                                               with_std=True)))],
+         verbose=False), verbose=True, use_case=MLUsecase.CLASSIFICATION, kwargs={})
+2025-08-24 09:29:22,140:INFO:Adding model into prep_pipe
+2025-08-24 09:29:22,349:INFO:lightgbm_pipeline.pkl saved in current working directory
+2025-08-24 09:29:22,450:INFO:Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(exclude=None,
+                                    include=['qtd_filhos', 'idade',
+                                             'tempo_emprego',
+                                             'qt_pessoas_residencia', 'renda'],
+                                    transformer=SimpleImputer(add_indicator=False,
+                                                              copy=True,
+                                                              fill_value=None,
+                                                              keep_empty_features=False,
+                                                              missing_values=nan,
+                                                              strategy='mean'))),
+                ('categorical_imputer',
+                 TransformerWra...
+                 LGBMClassifier(boosting_type='gbdt', class_weight=None,
+                                colsample_bytree=1.0, importance_type='split',
+                                learning_rate=0.1, max_depth=-1,
+                                min_child_samples=20, min_child_weight=0.001,
+                                min_split_gain=0.0, n_estimators=100, n_jobs=-1,
+                                num_leaves=31, objective=None, random_state=123,
+                                reg_alpha=0.0, reg_lambda=0.0, subsample=1.0,
+                                subsample_for_bin=200000, subsample_freq=0))],
+         verbose=False)
+2025-08-24 09:29:22,450:INFO:save_model() successfully completed......................................
